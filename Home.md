@@ -32,7 +32,11 @@ Zoomed status:
 
 **2. just need a Micro SD card for the project**
 
-**3. Download SD-Installer-Win64_MiSTer and install to the SD Card**
+8/12/32gb is enough.
+
+**3. Download SD-Installer-Win64_MiSTer latest release and install to the SD Card**
+
+[SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
 
 **4. Download Menu_Mister (Boot Menu) and copy to the memory card **windows readable partition and overwrite/replace existing menu.sof file
 
