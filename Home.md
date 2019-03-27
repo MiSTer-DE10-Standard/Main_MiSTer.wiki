@@ -1,6 +1,6 @@
 Welcome to the DE10-Standard Edition of MiSTer - Main_MiSTer!
 
-**MiSTer Cores ported to Altera DE10-Standard FPGA Board ** (Cyclone V) 
+**MiSTer Cores ported to Altera DE10-Standard FPGA Board** (Cyclone V) 
 
 DE1-Standard is a rich hardware to run MiSTer and Cores, which means you just need a micro SD card and no need for any memory expansion or vga/audio expansion board.
 
