@@ -22,9 +22,9 @@ MiSTer scales original video resolution to a standard HDMI resolution (usually 1
 
 1. You need to set the dip switches on the board to the following position
 2. just need a Micro SD card for the project
-3. Download SD-Installer-Win64_MiSTer
-4. Download Menu_Mister (Boot Menu)
-5. Download the Cores you want to play
+3. Download SD-Installer-Win64_MiSTer and install to the SD Card
+4. Download Menu_Mister (Boot Menu) and copy to the memory card windows readable partition and overwrite/replace existing menu.sof file
+5. Download the Cores and copy to the memory card partition
 
 This project brought to you by
 http://www.modernhackers.com
