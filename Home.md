@@ -12,5 +12,7 @@ This port leverages all built-in hardware capabilities of the board:
 
 All ported and tested cores for DE10-Standard (other hw in progress) will be available under this Wiki
 
+
+
 This project brought to you by
 http://www.modernhackers.com
