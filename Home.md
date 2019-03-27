@@ -25,6 +25,8 @@ MiSTer scales original video resolution to a standard HDMI resolution (usually 1
 You can find the dip switches on the bottom-left corner:
 
 <img width="762" alt="MiSTer-DE10-Standard-DIP-switches1" src="https://user-images.githubusercontent.com/48863050/55109151-6ab4ca00-50d5-11e9-8bab-938d6fcbe436.png">
+ 
+ 
 
 Zoomed status:
 
