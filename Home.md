@@ -10,7 +10,7 @@ This port leverages all built-in hardware capabilities of the board:
 * Audio output
 * 2x Standard USB connectors
 
-All ported and tested cores for DE10-Standard (other hw in progress) will be available under this Wiki
+All ported and tested cores for DE10-Standard will be available under this Wiki main index page.
 
 ![MiSTer-DE10-Standard](https://user-images.githubusercontent.com/48863050/55107010-8e294600-50d0-11e9-8718-ee592f3e6f1a.jpg)
 
