@@ -20,13 +20,19 @@ MiSTer scales original video resolution to a standard HDMI resolution (usually 1
 
 ## How does it work?
 
-1. You need to set the dip switches on the board to the following position
+**1. You need to set the dip switches on the board to the following position**
+
 <img width="762" alt="MiSTer-DE10-Standard-DIP-switches1" src="https://user-images.githubusercontent.com/48863050/55109151-6ab4ca00-50d5-11e9-8bab-938d6fcbe436.png">
+
 <img width="110" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
-2. just need a Micro SD card for the project
-3. Download SD-Installer-Win64_MiSTer and install to the SD Card
-4. Download Menu_Mister (Boot Menu) and copy to the memory card windows readable partition and overwrite/replace existing menu.sof file
-5. Download the Cores and copy to the memory card partition
+
+**2. just need a Micro SD card for the project**
+
+**3. Download SD-Installer-Win64_MiSTer and install to the SD Card**
+
+**4. Download Menu_Mister (Boot Menu) and copy to the memory card **windows readable partition and overwrite/replace existing menu.sof file
+
+**5. Download the Cores and copy to the memory card partition**
 
 This project brought to you by
 http://www.modernhackers.com
