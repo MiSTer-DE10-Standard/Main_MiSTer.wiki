@@ -30,6 +30,7 @@ Zoomed status:
 
 <img width="330" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
 
+
 **2. just need a Micro SD card for the project**
 
 Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
