@@ -8,6 +8,7 @@ This port leverages all built-in hardware capabilities of the board:
 * integrated 64mb SDRAM
 * VGA Output
 * Audio output
+* 2x Standard USB connectors
 
 All ported and tested cores for DE10-Standard (other hw in progress) will be available under this Wiki
 
