@@ -24,7 +24,7 @@ MiSTer scales original video resolution to a standard HDMI resolution (usually 1
 
 <img width="762" alt="MiSTer-DE10-Standard-DIP-switches1" src="https://user-images.githubusercontent.com/48863050/55109151-6ab4ca00-50d5-11e9-8bab-938d6fcbe436.png">
 
-<img width="110" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
+<img width="330" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
 
 **2. just need a Micro SD card for the project**
 
