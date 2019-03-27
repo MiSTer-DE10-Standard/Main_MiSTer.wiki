@@ -32,7 +32,7 @@ Zoomed status:
 
 **2. just need a Micro SD card for the project**
 
-8/12/32gb is enough.
+Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 **3. Download SD-Installer-Win64_MiSTer latest release and install to the SD Card**
 
