@@ -42,7 +42,7 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
 
 **4. Download Menu_Mister (Boot Menu) and copy to the memory card**
-to windows readable partition and rename the release / menu_20XXXXXX.rbf file to menu.rbf and overwrite existing SD card menu.rbf file.
+Download Menu to the windows partition of your Micro SD card the latest Menu_MiSTer release and rename the release  file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing SD card menu.rbf file.
 
 **5. Download the Cores and copy to the memory card partition**
 
