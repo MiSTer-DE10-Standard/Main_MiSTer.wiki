@@ -1,6 +1,6 @@
 ## Welcome to the DE10-Standard Edition of MiSTer - Main_MiSTer!
 
-**MiSTer VIP version of the Cores ported to Altera DE10-Standard FPGA Board** (Cyclone V) 
+**MiSTer Cores including VIP versions ported to Altera DE10-Standard FPGA Board** (Cyclone V) 
 
 DE10-Standard is a rich hardware to run MiSTer Menu and VIP version Cores including scandoubler, which means you just need a micro SD card and no need for any memory expansion or vga/audio daughter boards.
 
