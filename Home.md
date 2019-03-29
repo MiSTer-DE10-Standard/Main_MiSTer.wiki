@@ -158,7 +158,7 @@ The following is a recommended DE10-Standard MiSTer.ini config:
 
 **5. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing menu.rbf file**
 
-Download the latest [Menu Core](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
+Download the latest [Menu Core](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
 
 **6. Download the wished DE10-standard compatible Cores and copy to the memory card partition**
 
