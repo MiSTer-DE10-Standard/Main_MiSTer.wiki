@@ -46,7 +46,7 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 **4. Configure /media/fat/config/MiSTer.ini**
 
-You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor and multimedia, otherwise the sound will be too high and can cause audio distortion.
+You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor and multimedia, otherwise the sound volume will be too high and it will cause audio distortion for Wolfson audio chip on DE10-Standard.
 
 The following is a recommended DE10-Standard MiSTer.ini config:
 
