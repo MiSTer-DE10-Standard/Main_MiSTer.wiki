@@ -48,8 +48,8 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor.
 The following is a standard DE10-Standard MiSTer.ini config:
-`[MiSTer]`
-`key_menu_as_rgui=0     ; set to 1 to make the MENU key map to RGUI in Minimig (e.g. for Right Amiga)`
+`[MiSTer]`\n
+`key_menu_as_rgui=0     ; set to 1 to make the MENU key map to RGUI in Minimig (e.g. for Right Amiga)`\n
 `forced_scandoubler=1   ; set to 1 to run scandoubler on VGA output always (depends on core).`
 `ypbpr=0                ; set to 1 for YPbPr on VGA output.`
 `composite_sync=0       ; set to 1 for composite sync on HSync signal of VGA output.`
