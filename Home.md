@@ -18,7 +18,7 @@ All ported and tested cores for DE10-Standard will be available under this Wiki 
 
 Due to a larger FPGA, bigger systems can be created. It's also possible to add more support from ARM side. For example TZX tape format can be parsed on ARM and then send to FPGA. Firmware is not limited by code size or available RAM. It'e even possible to emulate some parts of system on ARM which is not available in FPGA (so-called hybrid emulator).
 
-DE10-Standard port of MiSTer scales original video resolution to a standard VGA resolution (usually 1280x720p60), so you don't need to look for some ancient monitor low HZ monitor. (you will have to enable scaler mode in MiSTer.ini)
+DE10-Standard port of MiSTer scales original video resolution to a standard VGA resolution (usually 1280x720p60), so you don't need to look for some ancient low HZ monitor. (you will have to enable scaler mode in MiSTer.ini)
 
 ## How does it work?
 
