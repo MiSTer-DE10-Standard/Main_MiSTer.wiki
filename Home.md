@@ -43,7 +43,7 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
 
-**4. MiSTer.ini
+**4. Configure /media/fat/config/MiSTer.ini **
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor.
 The following is a standard DE10-Standard MiSTer.ini config:
