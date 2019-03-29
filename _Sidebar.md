@@ -1,8 +1,8 @@
-Cores:
+### Cores:
 [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
 
-Tools:
+### Tools:
 [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
 
-Others:
+### Others:
 [Main_MiSTer](https://github.com/MiSTer-DE10-Standard/Main_MiSTer)
