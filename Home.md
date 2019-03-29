@@ -30,7 +30,7 @@ You can find the dip switches on the bottom-left corner:
  
  
 
-Zoomed status:
+Zoomed dip switch status:
 
 <img width="330" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
 
