@@ -48,7 +48,7 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor and multimedia, otherwise the sound will be too high and can cause audio distortion.
 
-The following is a standard DE10-Standard MiSTer.ini config:
+The following is a recommended DE10-Standard MiSTer.ini config:
 
 `[MiSTer]`
 
