@@ -166,5 +166,7 @@ You can find core list on the right box.
 
 [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
 
+[SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
+
 This project brought to you by
 http://www.modernhackers.com
