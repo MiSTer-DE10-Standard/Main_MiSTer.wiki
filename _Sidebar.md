@@ -1,5 +1,6 @@
 ### Cores:
 [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
+[SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
 
 ### Tools:
 [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
