@@ -43,16 +43,16 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
 [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
 
-**4. Configure /media/fat/config/MiSTer.ini **
+**4. Configure /media/fat/config/MiSTer.ini**
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor.
 The following is a standard DE10-Standard MiSTer.ini config:
 
-**4. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing mister.rbf file**
+**5. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing mister.rbf file**
 
 Download Menu to the windows partition of your Micro SD card the latest Menu_MiSTer release and rename the release  file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing SD card menu.rbf file.
 
-**5. Download the wihed DE10 compatible Cores and copy to the memory card partition**
+**6. Download the wished DE10 compatible Cores and copy to the memory card partition**
 
 You can find core list on the right box.
 
