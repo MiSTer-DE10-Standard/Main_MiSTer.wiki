@@ -34,6 +34,7 @@ Zoomed status:
 
 <img width="330" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
 
+If you miss this step your board is not able to boot-up from the SDCard and able to load the menu.rbf file and your video output will be blank.
 
 **2. Micro SD card for the project**
 
@@ -48,7 +49,7 @@ Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor.
 The following is a standard DE10-Standard MiSTer.ini config:
 
-**5. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing mister.rbf file**
+**5. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing menu.rbf file**
 
 Download Menu to the windows partition of your Micro SD card the latest Menu_MiSTer release and rename the release  file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing SD card menu.rbf file.
 
