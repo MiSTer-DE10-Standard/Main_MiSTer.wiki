@@ -150,9 +150,7 @@ The following is a recommended DE10-Standard MiSTer.ini config:
 `; You need to supply both PAL and NTSC modes if you want vsync_adjust to switch between`
 
 `; predefined modes as a base. This will reduce the range of pixel clock.`
-
 `;video_mode_ntsc=0`
-
 `;video_mode_pal=7`
 
 
