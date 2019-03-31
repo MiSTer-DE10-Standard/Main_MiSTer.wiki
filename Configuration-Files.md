@@ -2,9 +2,7 @@ Configuration files are stored on the SD-Card in the `config` folder. Editing co
 
 ## MiSTer.ini
 
-The MiSTer.ini configuration file contains settings for the MiSTer. The file itself can be found here: [MiSTer.ini](https://github.com/MiSTer-devel/Main_MiSTer/blob/master/MiSTer.ini).
-
-![picture](pictures/setup-config-files_mister-ini.png)
+The MiSTer.ini configuration file contains settings for the MiSTer. The file itself can be found here: [MiSTer.ini](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/blob/master/MiSTer.ini).
 
 Download and copy the `MiSTer.ini` file to the `config` folder on your SD-Card. Open it with your favorite editor (e.g. Notepad++) and change the parameters accordingly to the following description.
 
