@@ -59,9 +59,9 @@ Download the latest [Menu Core](https://github.com/MiSTer-DE10-Standard/Menu_MiS
 
 **6. Download the wished DE10-standard compatible Cores and copy to the memory card partition**
 
-You can find core list on the right box.
+You can find core list on the right sidebar box.
 
-[Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
+[DE10-Standard ported Cores](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/wiki/_Sidebar)
 
 [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
 
