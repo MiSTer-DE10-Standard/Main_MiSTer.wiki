@@ -63,9 +63,6 @@ You can find core list on the right sidebar box.
 
 [DE10-Standard ported Cores](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/wiki/_Sidebar)
 
-[Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
-
-[SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
 
 This project brought to you by
 http://www.modernhackers.com
