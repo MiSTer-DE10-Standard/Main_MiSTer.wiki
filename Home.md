@@ -36,15 +36,21 @@ Zoomed dip switch status:
 
 If you miss this step your board is not able to boot-up from the SDCard and not able to load the menu.rbf file and your video output will be blank.
 
-**2. Micro SD card for the project**
+**2. Slide Switches
+
+You need to set to high / up position all slide switches:
+
+<img width="379" alt="Slide-Switches" src="https://user-images.githubusercontent.com/48859672/55659688-01366900-5803-11e9-8dfb-a2b4f4a51acb.PNG">
+
+**3. Micro SD card for the project**
 
 Tested cards: Kingston/Sandisk 8/12/32gb micro sd.
 
-**3. Download SD-Installer-Win64_MiSTer latest release and install to the SD Card**
+**4. Download SD-Installer-Win64_MiSTer latest release and install to the SD Card**
 
 [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
 
-**4. Configure /media/fat/config/MiSTer.ini**
+**5. Configure /media/fat/config/MiSTer.ini**
 
 You have to configure the basic things, at least vga scaler mode in order to see picture on a standard VGA monitor and volumectl, otherwise the sound volume will be too high and it will cause audio distortion for Wolfson audio chip on DE10-Standard.
 
@@ -53,11 +59,11 @@ You have to configure the basic things, at least vga scaler mode in order to see
 [MiSter.ini wiki page](https://github.com/MiSTer-DE10-Standard/Main_MiSTer/wiki/Configuration-Files)
 
 
-**5. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing menu.rbf file**
+**6. Download Menu_Mister (Boot Menu) and copy to the memory card / overwrite existing menu.rbf file**
 
 Download the latest [Menu Core](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer) to the MiSTer_Data windows partition of your Micro SD card and rename the release file for example menu_20XXXXXX.rbf filename format to simply menu.rbf and overwrite existing menu.rbf file on the SD Card.
 
-**6. Download the wished DE10-standard compatible Cores and copy to the memory card partition**
+**7. Download the wished DE10-standard compatible Cores and copy to the memory card partition**
 
 You can find core list on the right sidebar box.
 
