@@ -42,7 +42,8 @@ If you miss this step your board is not able to boot-up from the SDCard and not 
 You need to set to high / up position all slide switches:
 
 
-<img width="379" alt="Slide-Switches" src="https://user-images.githubusercontent.com/48859672/55659688-01366900-5803-11e9-8dfb-a2b4f4a51acb.PNG">
+<img width="550" alt="Slide-Switches" src="https://user-images.githubusercontent.com/48859672/55659688-01366900-5803-11e9-8dfb-a2b4f4a51acb.PNG">
+
 
 
 **3. Micro SD card for the project**
