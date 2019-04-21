@@ -9,6 +9,7 @@
 * [Genesis, Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
 * [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
 * [SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
+* [NES_MiSTer](https://github.com/MiSTer-DE10-Standard/NES_MiSTer)
 
 ### Others:
 * [Main_MiSTer](https://github.com/MiSTer-DE10-Standard/Main_MiSTer)
