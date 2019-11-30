@@ -4,6 +4,7 @@
 * [Menu_MiSTer](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer)
 
 ### Cores:
+* [Apple 1](https://github.com/MiSTer-DE10-Standard/Apple-I_MiSTer)
 * [ao486](https://github.com/MiSTer-DE10-Standard/ao486_MiSTer)
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
 * [Genesis, Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
