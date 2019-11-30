@@ -5,6 +5,7 @@
 
 ### Cores:
 * [Apple 1](https://github.com/MiSTer-DE10-Standard/Apple-I_MiSTer)
+* [Atari 2600](https://github.com/MiSTer-DE10-Standard/Atari2600_MiSTer)
 * [ao486](https://github.com/MiSTer-DE10-Standard/ao486_MiSTer)
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
 * [Genesis, Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
