@@ -1,22 +1,38 @@
-### Tool:
+### Tooling
 * [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
-### Menu Core:
+### Menu Core
 * [Menu_MiSTer](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer)
 
-## FPGA Cores:
+## FPGA Cores
 
-### Historical Computing:
-https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer
-### Historical Computing:
+### Historical Computing
+* [Altair 8800](https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer)
+* [DEC PDP-1](https://github.com/MiSTer-DE10-Standard/PDP1_MiSTer)
 
+### Early Computers
 * [Apple 1](https://github.com/MiSTer-DE10-Standard/Apple-I_MiSTer)
-* [Atari 2600](https://github.com/MiSTer-DE10-Standard/Atari2600_MiSTer)
-* [ao486](https://github.com/MiSTer-DE10-Standard/ao486_MiSTer)
+* [Aquarius](https://github.com/MiSTer-DE10-Standard/Aquarius_MISTer)
+* [Atari 800XL](https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer)
+* [Commodore 16, Plus/4](https://github.com/MiSTer-DE10-Standard/C16_MiSTer)
+
+### 8-Bit Computers
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
-* [Genesis, Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
-* [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
-* [SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
+
+### 16-bit and 32-bit Computers
+* [Amiga](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
+* [ao486 (PC 386)](https://github.com/MiSTer-DE10-Standard/ao486_MiSTer)
+
+### Console - 1st and 2nd Gen
+* [Atari 2600](https://github.com/MiSTer-DE10-Standard/Atari2600_MiSTer)
+* [Atari 5200](https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer)
+
+### Console - 3rd Gen
 * [NES_MiSTer](https://github.com/MiSTer-DE10-Standard/NES_MiSTer)
 
-### Others:
+### Console - 4th Gen
+* [Genesis/Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
+* [NeoGeo](https://github.com/MiSTer-DE10-Standard/NeoGeo_MiSTer)
+* [SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
+
+### Others
 * [Main_MiSTer](https://github.com/MiSTer-DE10-Standard/Main_MiSTer)
