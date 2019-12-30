@@ -14,6 +14,9 @@
 * [Aquarius](https://github.com/MiSTer-DE10-Standard/Aquarius_MISTer)
 * [Atari 800XL](https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer)
 * [Commodore 16, Plus/4](https://github.com/MiSTer-DE10-Standard/C16_MiSTer)
+* [Commodore PET](https://github.com/MiSTer-DE10-Standard/PET2001_MiSTer)
+* [ht1080z / TRS-80 Model 1](https://github.com/MiSTer-DE10-Standard/HT1080Z_MiSTer)
+* [Jupiter Ace](https://github.com/MiSTer-DE10-Standard/Jupiter_MiSTer)
 
 ### 8-Bit Computers
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
