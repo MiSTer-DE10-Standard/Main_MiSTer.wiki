@@ -1,7 +1,10 @@
 ### Tooling
 * [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE10-Standard/SD-Installer-Win64_MiSTer)
+## Essentials
 ### Menu Core
 * [Menu_MiSTer](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer)
+### MisTer Main
+* [Main_MiSTer](https://github.com/MiSTer-DE10-Standard/Main_MiSTer)
 
 ## FPGA Cores
 
@@ -36,6 +39,3 @@
 * [Genesis/Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
 * [NeoGeo](https://github.com/MiSTer-DE10-Standard/NeoGeo_MiSTer)
 * [SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
-
-### Others
-* [Main_MiSTer](https://github.com/MiSTer-DE10-Standard/Main_MiSTer)
