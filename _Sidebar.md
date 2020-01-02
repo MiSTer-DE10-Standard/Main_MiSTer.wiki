@@ -20,6 +20,12 @@
 * [Commodore PET](https://github.com/MiSTer-DE10-Standard/PET2001_MiSTer)
 * [ht1080z / TRS-80 Model 1](https://github.com/MiSTer-DE10-Standard/HT1080Z_MiSTer)
 * [Jupiter Ace](https://github.com/MiSTer-DE10-Standard/Jupiter_MiSTer)
+* [TI-99/4A](https://github.com/MiSTer-DE10-Standard/TI-99_4A_MiSTer)
+* [ZX81](https://github.com/MiSTer-DE10-Standard/ZX81_MiSTer)
+
+### Eastern Computers
+* [Apogee](https://github.com/MiSTer-DE10-Standard/Apogee_MiSTer)
+* [BK0011M](https://github.com/MiSTer-DE10-Standard/BK0011M_MiSTer)
 
 ### 8-Bit Computers
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
