@@ -3,7 +3,7 @@
 ## Essentials
 ### Menu Core
 * [Menu_MiSTer](https://github.com/MiSTer-DE10-Standard/Menu_MiSTer)
-### MisTer Main
+### MiSTer Main
 * [Main_MiSTer](https://github.com/MiSTer-DE10-Standard/Main_MiSTer)
 
 ## FPGA Cores
