@@ -26,13 +26,25 @@
 ### Eastern Computers
 * [Apogee](https://github.com/MiSTer-DE10-Standard/Apogee_MiSTer)
 * [BK0011M](https://github.com/MiSTer-DE10-Standard/BK0011M_MiSTer)
+* [Orao](https://github.com/MiSTer-DE10-Standard/Orao_MiSTer)
+* [Vector 06C](https://github.com/MiSTer-DE10-Standard/Vector-06C_MiSTer)
+* [Specialist](https://github.com/MiSTer-DE10-Standard/Specialist_MiSTer)
 
 ### 8-Bit Computers
+* [Amstrad CPC 6128](https://github.com/MiSTer-DE10-Standard/Amstrad_MiSTer)
+* [Apple II+](https://github.com/MiSTer-DE10-Standard/Apple-II_MiSTer)
+* [BBC Micro B,Master](https://github.com/MiSTer-DE10-Standard/BBCMicro_MiSTer)
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE10-Standard/C64_MiSTer)
+* [Commodore VIC-20](https://github.com/MiSTer-DE10-Standard/VIC20_MiSTer)
+* [MSX](https://github.com/MiSTer-DE10-Standard/MSX_MiSTer)
+* [SAM Coupe](https://github.com/MiSTer-DE10-Standard/SAM-Coupe_MiSTer)
+* [Sinclair QL](https://github.com/MiSTer-DE10-Standard/QL_MiSTer)
+* [ZX Spectrum](https://github.com/MiSTer-DE10-Standard/ZX-Spectrum_MISTer)
 
 ### 16-bit and 32-bit Computers
-* [Amiga](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
+* [Acorn Archimedes](https://github.com/MiSTer-DE10-Standard/Archie_MiSTer)
 * [ao486 (PC 386)](https://github.com/MiSTer-DE10-Standard/ao486_MiSTer)
+* [Amiga](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
 
 ### Console - 1st and 2nd Gen
 * [Atari 2600](https://github.com/MiSTer-DE10-Standard/Atari2600_MiSTer)
