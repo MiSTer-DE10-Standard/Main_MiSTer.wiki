@@ -45,10 +45,14 @@
 * [Acorn Archimedes](https://github.com/MiSTer-DE10-Standard/Archie_MiSTer)
 * [ao486 (PC 386)](https://github.com/MiSTer-DE10-Standard/ao486_MiSTer)
 * [Amiga](https://github.com/MiSTer-DE10-Standard/Minimig-AGA_MiSTer)
+* [Apple Macintosh Plus](https://github.com/MiSTer-DE10-Standard/MacPlus_MiSTer)
 
 ### Console - 1st and 2nd Gen
+* [Astrocade](https://github.com/MiSTer-DE10-Standard/Astrocade_MiSTer)
 * [Atari 2600](https://github.com/MiSTer-DE10-Standard/Atari2600_MiSTer)
 * [Atari 5200](https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer)
+* [Pong](https://github.com/MiSTer-DE10-Standard/Arcade-Pong_MiSTer)
+* [Vectrex](https://github.com/MiSTer-DE10-Standard/Vectrex_MiSTer)
 
 ### Console - 3rd Gen
 * [ColecoVision, SG-1000](https://github.com/MiSTer-DE10-Standard/ColecoVision_MiSTer)
