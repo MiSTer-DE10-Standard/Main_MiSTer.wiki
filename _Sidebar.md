@@ -51,9 +51,18 @@
 * [Atari 5200](https://github.com/MiSTer-DE10-Standard/Atari800_MiSTer)
 
 ### Console - 3rd Gen
+* [ColecoVision, SG-1000](https://github.com/MiSTer-DE10-Standard/ColecoVision_MiSTer)
+* [Master System](https://github.com/MiSTer-DE10-Standard/SMS_MiSTer)
 * [NES_MiSTer](https://github.com/MiSTer-DE10-Standard/NES_MiSTer)
 
 ### Console - 4th Gen
 * [Genesis/Megadrive](https://github.com/MiSTer-DE10-Standard/Genesis_MiSTer)
+* [MegaCD](https://github.com/MiSTer-DE10-Standard/MegaCD_MiSTer)
 * [NeoGeo](https://github.com/MiSTer-DE10-Standard/NeoGeo_MiSTer)
 * [SNES_MiSTer](https://github.com/MiSTer-DE10-Standard/SNES_MiSTer)
+* [TurboGrafx 16 / PC Engine](https://github.com/MiSTer-DE10-Standard/TurboGrafx16_MiSTer)
+
+### Console – Portables
+* [Gameboy, Gameboy Color](https://github.com/MiSTer-DE10-Standard/Gameboy_MiSTer)
+* [GBA / Gameboy Advance](https://github.com/MiSTer-DE10-Standard/GBA_MiSTer)
+* [Game Gear](https://github.com/MiSTer-DE10-Standard/SMS_MiSTer)
